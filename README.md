@@ -45,14 +45,16 @@ Browser ──► nginx (serves the React SPA, proxies /api and /uploads)
 
 ## Screenshots
 
-Demo with sample data (Bulgarian UI; the site also has an English version).
+Screenshots of the running site (the first two are the Bulgarian UI, the rest the English UI).
 
 | | |
 |---|---|
-| ![Home page](screenshots/01-home.png) | ![Recipe list with filters](screenshots/02-recipes.png) |
-| **Home page** | **Recipe list – filters by time, "what do I have at home" search** |
-| ![Recipe page](screenshots/03-recipe-detail.png) | ![Encyclopedia](screenshots/04-encyclopedia.png) |
-| **Recipe page – servings scaling, shopping list, print** | **Encyclopedia articles and newsletter sign-up** |
+| ![Home page](screenshots/01-home.png) | ![Featured and newest recipes](screenshots/02-featured-recipes.png) |
+| **Home page** – search by ingredient or dish, category shortcuts | **Home page** – featured, newest and quick recipes |
+| ![Recipe list](screenshots/03-recipe-list.png) | ![Recipe cards](screenshots/04-recipe-cards.png) |
+| **Recipe list** – category menu, "what do I have at home?" search, time filters, sorting | **Recipe cards** – photos, tags, difficulty, paging |
+| ![Recipe page](screenshots/05-recipe-page.png) | ![Ingredients and steps](screenshots/06-ingredients-and-steps.png) |
+| **Recipe page** – photo gallery, times, add to favourites / shopping list, print | **Ingredients and steps** – servings scaling, tick-off list, measure units switch |
 
 The shop section is hidden until the first product is added, so it is not shown here.
 
